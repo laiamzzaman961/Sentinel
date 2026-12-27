@@ -65,7 +65,3 @@ Exit code 0 = valid, exit code 1 = invalid.
 - No databases, background services, or local AI models required
 - Lightweight and standalone — designed for modest hardware
 - Not a production-ready security platform; do not use as an autonomous vulnerability scanner
-
-## License
-
-MIT. See the LICENSE file for details (to be added when creating the GitHub repository).
