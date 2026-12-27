@@ -6,8 +6,6 @@ Sentinel provides a standardized validation layer for AI-assisted security audit
 
 AI agents perform the security analysis. Sentinel validates the reports they produce.
 
----
-
 ## Why Sentinel?
 
 AI coding agents can inspect source code, identify potential vulnerabilities, and generate security audit reports. However, those reports can contain unsupported claims, incomplete evidence, inconsistent findings, or incorrect release recommendations.
@@ -16,7 +14,7 @@ Sentinel addresses the reporting and validation side of this problem.
 
 It provides an independent framework for checking whether security audit reports meet defined structural, evidentiary, and policy requirements.
 
-**Sentinel does not replace security analysis. It makes security reporting more structured, consistent, and verifiable.**
+Sentinel does not replace security analysis. It makes security reporting more structured, consistent, and verifiable.
 
 ## Architecture
 
@@ -32,7 +30,7 @@ Defines the expected structure of security audit reports, including required fie
 
 **Report Validator** (`sentinel/validator.py`)
 
-Standard-library Python implementation that validates reports at runtime, enforcing:
+A standard-library Python implementation that validates reports at runtime, enforcing:
 
 - Required fields.
 - Allowed severity values: Critical, High, Medium, Low, Informational.
@@ -52,7 +50,7 @@ Sentinel currently includes a Claude Code project skill:
 
 `.claude/skills/sentinel-security-audit/SKILL.md`
 
-It instructs compatible AI agents to:
+It instructs Claude Code to:
 
 - Inspect relevant source code and tests.
 - Identify potential vulnerabilities.
@@ -101,7 +99,7 @@ git clone https://github.com/laiamzzaman961/Sentinel.git
 cd Sentinel
 ```
 
-Sentinel Core currently uses Python's standard library and requires no third-party runtime dependencies.
+Sentinel Core uses Python's standard library and requires no third-party runtime dependencies.
 
 ## Usage
 
@@ -171,11 +169,11 @@ These are proposed future development areas, not existing v0.1.0 detection capab
 
 Sentinel's planned development direction includes:
 
-1. **Documentation:** Installation guides, security coverage documentation, and contribution guidelines.
-2. **Universal Integrations:** Support for multiple AI coding environments.
-3. **Extensible Security Modules:** A documented architecture for adding specialized audit capabilities.
-4. **Benchmarking and Verification:** Systematic evaluation of audit quality, evidence accuracy, and validation reliability.
-5. **Distribution:** Improved installation and developer experience.
+- **Documentation:** Installation guides, security coverage documentation, and contribution guidelines.
+- **Universal Integrations:** Support for multiple AI coding environments.
+- **Extensible Security Modules:** A documented architecture for adding specialized audit capabilities.
+- **Benchmarking and Verification:** Systematic evaluation of audit quality, evidence accuracy, and validation reliability.
+- **Distribution:** Improved installation and developer experience.
 
 Future releases will prioritize maintaining a lightweight, independent core.
 
