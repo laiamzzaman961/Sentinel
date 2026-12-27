@@ -1,0 +1,12 @@
+{
+    "Sentinel":  "v0.1.0",
+    "hashes":  {
+                   "README":  "5f3c0ca38d5edd9031723ec4539f467a9867ebe60b445bc3e985216810ddca1a",
+                   "pyproject.toml":  "ca6d4d62249b6ff8446ed4a3d0646452eac8eed89b283ba0b5042e46e1466381",
+                   "init":  "f3d81de4265f978dc3403c06a05db573fcfeb7c84da0a5c5b42cee832f1cd369",
+                   "main":  "c14847cd4aae7aa3aacff7baf489a444f895bab569a29ae2dd64869acf380de8",
+                   "schema":  "b7669382c1f5cf88eb446048ed3bbb1839485aa628652bc33b9847e6c344908b",
+                   "validator":  "3444116e808f0c32a458211a7fe0da29b503bee70a9405abb290871cda55b9f2",
+                   "tests":  "2763425f28850c1e848a87ea747fbcad7630debac99d04d4eaf107e295d25b94"
+               }
+}

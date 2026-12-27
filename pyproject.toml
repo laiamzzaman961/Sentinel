@@ -1,0 +1,13 @@
+[project]
+name = "sentinel"
+version = "0.1.0"
+description = "Security audit report validation framework for AI coding agents"
+requires-python = ">=3.10"
+authors = [
+    {name = "Sentinel Project"},
+]
+license = {text = "MIT"}
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
